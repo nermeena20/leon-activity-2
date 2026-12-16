@@ -1,0 +1,124 @@
+/* Variables */
+:root {
+  --main-color: #10cab7;
+  --secondary-color: #2c4755;
+  --section-background: #f9f9f9;
+}
+
+/* Global rules */
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Work Sans", sans-serif;
+}
+
+.container {
+  padding-left: 20px;
+  padding-bottom: 20px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Start header */
+#logo {
+  width: 70px;
+}
+
+header {
+  padding: 15px;
+}
+
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header .links {
+  position: relative;
+}
+
+/* Keep the lecture icon style while using a real button. */
+header .links .menu-button {
+  display: block;
+  background: none;
+  border: 0;
+  padding: 0;
+  color: inherit;
+  cursor: pointer;
+}
+
+header .links i {
+  font-size: 25px;
+}
+
+header .links ul {
+  list-style: none;
+  z-index: 1;
+  position: absolute;
+  right: 0;
+  background-color: var(--section-background);
+  min-width: 200px;
+  padding: 0;
+  margin: 0;
+  display: none;
+}
+
+/* Touch and keyboard can focus the button, in addition to hover. */
+header .links:hover ul,
+header .links:focus-within ul {
+  display: block;
+}
+
+header ul a {
+  text-decoration: none;
+  display: block;
+  padding: 10px;
+  transition: 0.3s;
+}
+
+header ul a:hover {
+  padding-left: 20px;
+}
+
+header .links ul li:not(:last-child) a {
+  border-bottom: 1px solid #ddd;
+}
+/* End header */
+
+/* Start landing */
+#landing {
+  background-image: url("../images/landing.jpg");
+  background-size: cover;
+  height: calc(100vh - 60px);
+  position: relative;
+}
+
+#landing .intro {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  width: 300px;
+}
+
+#landing h1 {
+  font-size: 50px;
+  font-weight: bold;
+  color: var(--main-color);
+  margin: 0;
+}
+
+#landing p {
+  font-size: 20px;
+  line-height: 2;
+}
+/* End landing */
